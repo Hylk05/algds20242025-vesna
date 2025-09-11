@@ -2,7 +2,4 @@
 # Данный GITIGNORE-файл был автоматически создан Microsoft(R) Visual Studio.
 ################################################################################
 
-/,gitignore
-/.gitignore
-/README.md
-/Lab_J/CMakeLists.txt
+/.vs
